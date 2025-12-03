@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# VS Code / Cursor settings (如果你希望同步设置，可以删掉这一节)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug / temp
+debug/
+
