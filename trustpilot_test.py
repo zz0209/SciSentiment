@@ -1,7 +1,7 @@
 """
 Trustpilot Review Scraper - Test Script
 Purpose: Technical evaluation of Trustpilot as a data source for sentiment analysis
-Author: Shawn (Sciencia AI Internship)
+Author: Zi Zhu
 Date: 2025-11-28
 
 Safety measures:

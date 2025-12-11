@@ -16,8 +16,9 @@ import time
 
 # Test with Instagram
 # APP_ID = "com.instagram.android"
-APP_ID = "com.google.android.apps.docs"
-
+# APP_ID = "com.google.android.apps.docs"
+APP_ID = "com.openai.chatgpt"
+APP_NAME = "ChatGPT"
 TARGET_COUNT = 500
 OUTPUT_DIR = "results"
 
@@ -266,18 +267,18 @@ def main():
     save_to_json(
         cleaned_reviews,
         app_info,
-        f"{OUTPUT_DIR}/google_play_reviews_{timestamp}.json"
+        f"{OUTPUT_DIR}/google_play_reviews_{APP_NAME}_{timestamp}.json"
     )
     save_to_csv(
         cleaned_reviews,
-        f"{OUTPUT_DIR}/google_play_reviews_{timestamp}.csv"
+        f"{OUTPUT_DIR}/google_play_reviews_{APP_NAME}_{timestamp}.csv"
     )
     print("\n" + "="*60)
     print("TEST COMPLETE")
     print("="*60)
-    print(f"✓ App: {app_info['title']}")
-    print(f"✓ Reviews collected: {len(cleaned_reviews)}")
-    print(f"✓ Output directory: {OUTPUT_DIR}/")
+    print(f"App: {app_info['title']}")
+    print(f"Reviews collected: {len(cleaned_reviews)}")
+    print(f"Output directory: {OUTPUT_DIR}/")
 
 
 if __name__ == "__main__":
